@@ -7,6 +7,15 @@ as Markdown with [Kreuzberg](https://github.com/kreuzberg-dev/html-to-markdown).
 
 Run `npm ci` in the checkout, then start Pi with `pi -e ./src/index.ts`.
 
+### Search
+
+With OpenAI Codex, the extension enables native live web search using your
+existing login. Ask Pi to search the web and read a result. OpenAI runs
+the search, so it isn't a `tools.web_search()` function in Codemode.
+Other providers keep their existing search capabilities.
+
+### Read
+
 `web_read` takes one public HTTP or HTTPS URL and returns a single
 Markdown string with the page title in YAML frontmatter, followed by
 the main content with absolute links.
