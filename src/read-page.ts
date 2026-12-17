@@ -37,6 +37,5 @@ function toMarkdown({ html, url }: { html: ArrayBuffer; url: string }) {
   });
   if (!content) throw new Error("No Markdown content found.");
 
-  const title = JSON.stringify(document.title);
-  return `---\ntitle: ${title}\n---\n\n${content}`;
+  return { title: document.title, content };
 }
