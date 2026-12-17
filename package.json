@@ -1,0 +1,23 @@
+{
+  "name": "pi-readability",
+  "version": "0.0.0",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "dependencies": {
+    "@kreuzberg/html-to-markdown-node": "^3.7.2",
+    "jsdom": "^31.3.0",
+    "node-fetch": "^3.3.2",
+    "request-filtering-agent": "^3.3.1"
+  }
+}
